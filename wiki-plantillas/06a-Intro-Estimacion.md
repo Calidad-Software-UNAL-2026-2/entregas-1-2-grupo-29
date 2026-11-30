@@ -52,7 +52,8 @@ resultados finales de ambas técnicas._
 | FPA | 72,08 puntos de función ajustados | Se obtuvieron 68 puntos no ajustados, un VAF de 1,06 y un esfuerzo estimado de 576,64 horas, utilizando una productividad de 8 horas/PF. |
 | Planning Poker | 61 puntos de historia | Resultado de la estimación colaborativa de 12 elementos de trabajo, con tres estimaciones individuales y un valor de consenso por elemento. |
 
-<!-- Arrastra aquí el archivo de Excel con el detalle completo -->c:\Users\JAIME\Desktop\Estimacion_Paperless_FPA_PlanningPoker.xlsx
+<!-- Arrastra aquí el archivo de Excel con el detalle completo -->
+
 
 ---
 
