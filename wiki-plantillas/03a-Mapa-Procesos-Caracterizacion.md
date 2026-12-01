@@ -127,3 +127,13 @@ Se seleccionan los procesos pertinentes al desarrollo, gestión y operación de 
 - **Actividades:** Monitorear el sistema, corregir errores, realizar respaldos, verificar su integridad y restaurar documentos cuando sea necesario.
 - **Salidas:** Sistema actualizado, incidentes resueltos, respaldos verificados y registros de recuperación.
 - **Recursos:** Administrador del sistema, equipo de TI, infraestructura de almacenamiento y herramientas de respaldo.
+
+### 2.4 Relación entre los procesos definidos y el mapa generado
+
+El mapa de procesos generado mediante el workflow `mapa-procesos-flujo-unico.yml` representa la secuencia principal del ciclo de desarrollo de Paperless, compuesta por los procesos de Requisitos, Diseño, Implementación y Testing.
+
+Los procesos de Despliegue y transición, así como Operación, mantenimiento y recuperación, también forman parte de los procesos clave seleccionados para el proyecto, pero se documentan de manera independiente y no están representados en la secuencia automatizada del workflow.
+
+Esta separación permite mantener una representación clara del flujo principal de desarrollo sin excluir las actividades necesarias para la entrega, operación y mantenimiento de la plataforma.
+
+Debido al modelo iterativo e incremental seleccionado, los resultados de las pruebas y la retroalimentación obtenida en cada incremento sirven como entrada para ajustar los requisitos y planificar las siguientes iteraciones.
