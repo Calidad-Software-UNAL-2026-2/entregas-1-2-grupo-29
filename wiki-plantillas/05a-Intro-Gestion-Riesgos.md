@@ -31,6 +31,9 @@ Planificación de respuestas: definir estrategias y acciones para evitar, mitiga
 
 Seguimiento y control: revisar periódicamente los riesgos registrados, verificar el cumplimiento de las acciones definidas y actualizar su estado cuando se presenten cambios.
 
+<img width="950" height="344" alt="Paso 5" src="https://github.com/user-attachments/assets/e32cec9e-dbdd-49a0-9d10-90a3f117699d" />
+
+
 > El Registro de Riesgos completo (causa, efecto, responsable, análisis
 > cualitativo, estrategia, plan de acción) se lleva como **Issues** con
 > label `riesgo` — ver vista "Registro de Riesgos" en el Project.
