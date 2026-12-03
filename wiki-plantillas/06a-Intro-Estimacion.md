@@ -2,11 +2,11 @@
 
 ## Desarrollo del tailoring
 
-El equipo del proyecto **Plataforma de Archivo Digital Paperless** aborda la estimación de esfuerzos, la estructuración del cronograma y la definición del presupuesto mediante un ejercicio de *tailoring* (adaptación normativa) basado en los procesos de la norma **ISO/IEC/IEEE 12207:2017** y las prácticas del modelo **CMMI**, tomando como insumo la línea base de requisitos aprobada (Paso 2), el mapa de procesos (Paso 3), la Estructura de Desglose del Trabajo — EDT (Paso 4) y el registro de riesgos (Paso 5)[cite: 56, 57, 144].
+El equipo del proyecto **Plataforma de Archivo Digital Paperless** aborda la estimación de esfuerzos, la estructuración del cronograma y la definición del presupuesto mediante un ejercicio de *tailoring* (adaptación normativa) basado en los procesos de la norma **ISO/IEC/IEEE 12207:2017** y las prácticas del modelo **CMMI**, tomando como insumo la línea base de requisitos aprobada (Paso 2), el mapa de procesos (Paso 3), la Estructura de Desglose del Trabajo — EDT (Paso 4) y el registro de riesgos (Paso 5).
 
 ### 1. Adaptación de ISO/IEC/IEEE 12207:2017 (Proceso 6.3.1 — Planificación del Proyecto)
 
-Dado el contexto académico del proyecto (alcance delimitado, equipo de cinco integrantes y un horizonte de ejecución estimado de seis meses), se retoma la actividad **b) Planificar la gestión del proyecto y la gestión técnica** del proceso 6.3.1, la cual había sido diferida en el Paso 4[cite: 46, 57]:
+Dado el contexto académico del proyecto (alcance delimitado, equipo de cinco integrantes y un horizonte de ejecución estimado de seis meses), se retoma la actividad **b) Planificar la gestión del proyecto y la gestión técnica** del proceso 6.3.1, la cual había sido diferida en el Paso 4:
 
 | Actividad / Tarea | Decisión | Justificación |
 |---|---|---|
