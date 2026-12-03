@@ -1,62 +1,42 @@
 # Paso 6.1 — Introducción a Estimación, Cronograma y Presupuesto
 
-Redactar una breve introducción de cómo el equipo abordará la
-estimación de esfuerzos, el cronograma y el presupuesto, mediante un
-ejercicio de *tailoring* de los procesos correspondientes de la norma
-de ciclo de vida (ISO/IEC/IEEE 12207:2017) y de los objetivos y
-prácticas específicas y genéricas del CMMI asociados a dichos procesos.
-
-> Este ejercicio debe ser liderado por un (1) integrante del equipo,
-> distinto de quien lideró el Paso 5, de modo que — junto con los tres
-> (3) procesos mínimos del Paso 7 — cada uno de los cinco integrantes
-> del equipo realice un ejercicio completo e independiente de
-> *tailoring* de ISO/IEC/IEEE 12207 y CMMI.
-
 ## Desarrollo del tailoring
 
-# Paso 6.1 — Introducción a Estimación, Cronograma y Presupuesto
+El equipo del proyecto **Plataforma de Archivo Digital Paperless** aborda la estimación de esfuerzos, la estructuración del cronograma y la definición del presupuesto mediante un ejercicio de *tailoring* (adaptación normativa) basado en los procesos de la norma **ISO/IEC/IEEE 12207:2017** y las prácticas del modelo **CMMI**, tomando como insumo la línea base de requisitos aprobada (Paso 2), el mapa de procesos (Paso 3), la Estructura de Desglose del Trabajo — EDT (Paso 4) y el registro de riesgos (Paso 5)[cite: 56, 57, 144].
 
-## Desarrollo del tailoring
+### 1. Adaptación de ISO/IEC/IEEE 12207:2017 (Proceso 6.3.1 — Planificación del Proyecto)
 
-El equipo del proyecto Paperless realizará la estimación de esfuerzos, la planificación del cronograma y la elaboración del presupuesto mediante un ejercicio de *tailoring* de los procesos correspondientes de la norma ISO/IEC/IEEE 12207:2017 y de los objetivos y prácticas específicas y genéricas del modelo CMMI relacionados con la planificación y gestión del proyecto.
+Dado el contexto académico del proyecto (alcance delimitado, equipo de cinco integrantes y un horizonte de ejecución estimado de seis meses), se retoma la actividad **b) Planificar la gestión del proyecto y la gestión técnica** del proceso 6.3.1, la cual había sido diferida en el Paso 4[cite: 46, 57]:
 
-Para este ejercicio se tomarán como referencia las actividades relacionadas con la estimación de recursos, esfuerzo, duración y costos, así como la definición y seguimiento de las actividades necesarias para cumplir con los objetivos y entregables establecidos para Paperless. Estos elementos serán evaluados y adaptados teniendo en cuenta el alcance del proyecto, el modelo de ciclo de vida iterativo e incremental, la disponibilidad de los integrantes del equipo y el periodo académico de seis meses.
+| Actividad / Tarea | Decisión | Justificación |
+|---|---|---|
+| **Definir y mantener el cronograma del proyecto** | **Se aplica completa** | Permite organizar los entregables de la EDT en incrementos manejables dentro del plazo de seis meses, estableciendo dependencias, hitos, estimaciones PERT y ruta crítica en la vista *Roadmap* de GitHub Projects. |
+| **Estimar el esfuerzo y los recursos necesarios** | **Se aplica completa** | Se emplean dos técnicas complementarias (FPA y Planning Poker) para dimensionar funcionalmente el sistema y consensuar el esfuerzo técnico requerido por el equipo. |
+| **Definir el presupuesto y la asignación de costos** | **Se aplica completa** | Permite traducir el esfuerzo estimado y los recursos tecnológicos en un presupuesto estructurado, incluyendo reservas de contingencia y de gestión, así como su distribución temporal (Curva S). |
+| **Planificar la adquisición y contratación externa** | **No se aplica** | Al tratarse de un desarrollo académico ejecutado íntegramente por el equipo de trabajo con herramientas disponibles o de uso gratuito, no existen procesos reales de licitación ni compra a terceros. |
 
-El ejercicio de *tailoring* permitirá determinar qué actividades y prácticas se aplicarán completamente, cuáles se adaptarán parcialmente y cuáles no serán aplicables al contexto del proyecto, justificando cada decisión según las necesidades y capacidades del equipo.
+### 2. Adaptación de CMMI (Área de Proceso: Planificación del Proyecto — PP)
 
-Para estimar el esfuerzo de desarrollo se utilizarán dos técnicas complementarias:
+Se adopta el objetivo específico **SG 1 (Establecer estimaciones)** y el objetivo genérico **GG 2 (Institucionalizar un proceso administrado)**, adaptando sus prácticas al entorno colaborativo de GitHub:
 
-- **Análisis de Puntos de Función (FPA):** permitirá estimar el tamaño funcional del sistema a partir de sus funcionalidades y componentes, proporcionando una base para calcular el esfuerzo requerido para su desarrollo.
-- **Planning Poker:** permitirá realizar estimaciones colaborativas del esfuerzo o complejidad de las actividades de desarrollo, aprovechando el conocimiento y la experiencia de los integrantes del equipo para llegar a estimaciones consensuadas.
-
-Los resultados de ambas técnicas se documentarán en una hoja de cálculo externa y se presentarán mediante una tabla resumen, con el fin de comparar las estimaciones obtenidas y utilizarlas como referencia para la planificación del proyecto.
-
-Por otra parte, el cronograma se organizará en el GitHub Project del equipo, en la vista **«Roadmap»**, donde se registrarán las actividades, los hitos, sus duraciones y dependencias. También se utilizará el análisis PERT para estimar la duración de las actividades y determinar la ruta crítica, identificando aquellas cuya demora podría afectar la fecha de finalización del proyecto.
-
-Finalmente, el presupuesto y la curva S se documentarán en la página **`06b-Presupuesto-Curva-S`**, relacionando los costos estimados con la distribución del esfuerzo y el avance previsto durante el desarrollo.
-
-Con este enfoque, el equipo busca establecer estimaciones justificadas, organizar adecuadamente el trabajo y realizar seguimiento al esfuerzo, los tiempos y los costos necesarios para completar la plataforma Paperless dentro del alcance y periodo definidos.
+| Práctica CMMI | Qué exige | Cómo se cumple en Paperless |
+|---|---|---|
+| **SP 1.1 Estimar el alcance del proyecto** | Descomponer el trabajo para fundamentar las estimaciones. | Se utiliza la EDT/WBS definida en el Paso 4 y los 6 módulos funcionales registrados en GitHub Issues como base para el conteo de funciones. |
+| **SP 1.2 Establecer estimaciones de los atributos de los productos de trabajo y tareas** | Cuantificar el tamaño y la complejidad del software. | Se aplica **Análisis de Puntos de Función (FPA)** para medir el tamaño funcional y **Planning Poker** para estimar la complejidad relativa en consenso con los 5 integrantes. |
+| **SP 1.4 Determinar las estimaciones de esfuerzo y costo** | Calcular el esfuerzo y presupuesto a partir del tamaño estimado. | Se convierte el tamaño funcional ajustado a horas de desarrollo mediante un factor de productividad definido por el equipo, sirviendo de insumo para el presupuesto y el cronograma. |
+| **GP 2.2 / GP 2.6 Planificar el proceso y administrar la configuración** | Ejecutar la estimación de forma ordenada y versionada. | Los cálculos detallados se consolidan en una hoja de cálculo versionada y adjunta en la wiki, vinculada con los *Milestones* e *Issues* del repositorio. |
 
 ---
 
 ## Estimación de esfuerzos (FPA + Planning Poker)
 
-_Desarrollar en una hoja de cálculo externa (Excel/Sheets) y adjuntarla
-arrastrándola a este editor. Debajo, agregar la tabla-resumen con los
-resultados finales de ambas técnicas._
+Para garantizar objetividad y reducir el sesgo en la planificación, el equipo aplicó dos técnicas independientes sobre las funcionalidades de **Paperless** (gestión de usuarios y permisos, digitalización y OCR, clasificación y metadatos, búsqueda avanzada, auditoría/reportes y copias de seguridad/recuperación), consolidando los cálculos en la hoja de cálculo adjunta
 
 ### Resumen de resultados
 
 | Técnica | Resultado | Observaciones |
 |---|---|---|
-| FPA | 72,08 puntos de función ajustados | Se obtuvieron 68 puntos no ajustados, un VAF de 1,06 y un esfuerzo estimado de 576,64 horas, utilizando una productividad de 8 horas/PF. |
-| Planning Poker | 61 puntos de historia | Resultado de la estimación colaborativa de 12 elementos de trabajo, con tres estimaciones individuales y un valor de consenso por elemento. |
+| **FPA (Análisis de Puntos de Función)** | **72,08 PF ajustados** (**576,64 horas** de esfuerzo) | Calculado a partir del conteo de entradas externas, salidas, consultas, archivos lógicos internos e interfaces externas de los 6 módulos de Paperless, aplicando una productividad de **8 horas/PF**. 
+| **Planning Poker** | **61 puntos de historia** | Estimación colaborativa y consensuada entre los cinco integrantes del equipo sobre la complejidad técnica e incertidumbre de las historias de usuario de cada módulo.
 
-<!-- Arrastra aquí el archivo de Excel con el detalle completo -->
-
-
----
-
-> El cronograma (hitos, actividades, PERT, ruta crítica) se gestiona en
-> el Project del equipo, vista "Roadmap". El presupuesto y la curva S
-> se documentan en [[06b-Presupuesto-Curva-S]].
+[Estimacion_Paperless_FPA_PlanningPoker.xlsx](https://github.com/user-attachments/files/35817136/Estimacion_Paperless_FPA_PlanningPoker.xlsx)
