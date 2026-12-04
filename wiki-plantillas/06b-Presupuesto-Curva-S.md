@@ -25,12 +25,16 @@ La Curva S representa la distribución acumulada del **Presupuesto Base (BAC = $
 | **Mes 6** (May–Jun 2027) | Verificación Integral y Entrega (`H6`) | 74,96 h | $2.061.488 | $15.857.600 | 100,0% |
 | **Total (BAC)** | **Proyecto Paperless completo** | **576,64 h** | **$15.857.600** | **$15.857.600** | **100,0%** |
 
-```text
-100% |                                              * (100% - $15.86M)
- 87% |                                       * (87% - $13.80M)
- 67% |                                * (67% - $10.62M)
- 45% |                         * (45% - $7.14M)
- 25% |                  * (25% - $3.96M)
- 10% |           * (10% - $1.59M)
-  0% +----------------------------------------------------------------
-       Mes 1      Mes 2      Mes 3      Mes 4      Mes 5      Mes 6
+## Resumen y conclusión del trabajo práctico en GitHub Projects
+
+En el GitHub Project del equipo (**PMP — grupo-29**) se estructuró y centralizó la planificación operativa de la **Plataforma de Archivo Digital Paperless** mediante la vista **Roadmap**, articulando seis hitos mensuales (**Milestones** `H1` a `H6`) y los módulos funcionales del sistema (`[MOD-00]` a `[MOD-06]`) dentro del horizonte de ejecución de seis meses (diciembre de 2026 a junio de 2027).
+
+* **Cronograma e hitos (enfoque iterativo e incremental):** El calendario organiza el proyecto en seis fases secuenciales con entregas verificables:
+  * **H1 (Mes 1):** Planificación y aprobación de la línea base de requisitos.
+  * **H2 (Mes 2):** Diseño arquitectónico, esquema de base de datos SQL y controles de seguridad.
+  * **H3 (Mes 3 — Incremento 1):** Gestión de usuarios/permisos (`MOD-01`) y carga/digitalización de documentos (`MOD-02`).
+  * **H4 (Mes 4 — Incremento 2):** Integración con motor OCR, clasificación y metadatos (`MOD-03`), y búsqueda avanzada (`MOD-04`).
+  * **H5 (Mes 5 — Incremento 3):** Auditoría y reportes administrativos (`MOD-05`), más copias de seguridad y restauración verificada (`MOD-06`).
+  * **H6 (Mes 6):** Pruebas integrales y no funcionales (tiempos de respuesta < 2 s, disponibilidad del 99,9%, MTBF ≥ 1.000 h, usabilidad SUS ≥ 80 y restauración ≥ 99%), documentación final y entrega.
+* **Análisis PERT y Ruta Crítica:** Mediante la evaluación probabilística de tiempos ($t_e = (O + 4M + P)/6$), se determinó una duración total esperada de **24 semanas (6 meses)**. La **ruta crítica** está conformada por la secuencia `Planificación (2 sem.) → Requisitos (2 sem.) → Diseño (4 sem.) → Incremento 1 (4 sem.) → Incremento 2 (4 sem.) → Incremento 3 (4 sem.) → Verificación y Entrega (4 sem.)`, sin holgura disponible, mientras que la elaboración paralela de manuales técnicos y de usuario cuenta con una holgura de 3 semanas.
+* **Conclusión:** La integración entre las estimaciones de esfuerzo (FPA: `72,08 PF` / `576,64 horas` y Planning Poker: `61 puntos`), el presupuesto con reservas (`$16.650.480 COP` totales distribuidos en la Curva S) y la trazabilidad visual en GitHub Projects permite al equipo monitorear desviaciones de tiempo y costo en cada iteración, garantizando el cumplimiento del alcance aprobado.
