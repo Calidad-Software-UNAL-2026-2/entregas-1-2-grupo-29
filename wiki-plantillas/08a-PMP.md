@@ -1,4 +1,4 @@
-# Paso 8.2 — Plan de Gestión del Proyecto (PMP) según ISO/IEC/IEEE 16326:2009
+# Paso 8.2 — Plan de Gestión del Proyecto (PMP)
 
 ## 1. Visión general del proyecto (ISO/IEC/IEEE 16326:2009 — Cláusula 6.1)
 
