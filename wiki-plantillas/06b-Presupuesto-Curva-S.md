@@ -25,6 +25,9 @@ La Curva S representa la distribución acumulada del **Presupuesto Base (BAC = $
 | **Mes 6 (`H6`)** | Testing Integral y Cierre | 46,14 h | 8% | $1.268.608 | $15.857.600 | 100% |
 | **Total BAC** | **Proyecto Completo** | **576,64 h** | **100%** | **$15.857.600** | **$15.857.600** | **100%** |
 
+<img width="1376" height="768" alt="curva s" src="https://github.com/user-attachments/assets/598da9e7-9ca2-4950-8c8d-3a390a665f40" />
+
+
 ## Resumen y conclusión del trabajo práctico en GitHub Projects
 
 En el GitHub Project del equipo (**PMP — grupo-29**) se estructuró y centralizó la planificación operativa de la **Plataforma de Archivo Digital Paperless** mediante la vista **Roadmap**, articulando seis hitos mensuales (**Milestones** `H1` a `H6`) y los módulos funcionales del sistema (`[MOD-00]` a `[MOD-06]`) dentro del horizonte de ejecución de seis meses (diciembre de 2026 a junio de 2027).
