@@ -39,4 +39,5 @@ Para garantizar objetividad y reducir el sesgo en la planificación, el equipo a
 | **FPA (Análisis de Puntos de Función)** | **72,08 PF ajustados** (**576,64 horas** de esfuerzo) | Calculado a partir del conteo de entradas externas, salidas, consultas, archivos lógicos internos e interfaces externas de los 6 módulos de Paperless, aplicando una productividad de **8 horas/PF**. 
 | **Planning Poker** | **61 puntos de historia** | Estimación colaborativa y consensuada entre los cinco integrantes del equipo sobre la complejidad técnica e incertidumbre de las historias de usuario de cada módulo.
 
-[Estimacion_Paperless_FPA_PlanningPoker.xlsx](https://github.com/user-attachments/files/35817136/Estimacion_Paperless_FPA_PlanningPoker.xlsx)
+[Estimacion_Paperless_FPA_PlanningPoker.xlsx](https://github.com/user-attachments/files/35897502/Estimacion_Paperless_FPA_PlanningPoker.xlsx)
+
