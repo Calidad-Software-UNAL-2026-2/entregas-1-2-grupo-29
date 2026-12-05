@@ -15,15 +15,15 @@ Tomando como base el esfuerzo estimado mediante Análisis de Puntos de Función 
 
 La Curva S representa la distribución acumulada del **Presupuesto Base (BAC = $15.857.600 COP)** a lo largo de los seis meses de ejecución de Paperless. Refleja un inicio progresivo durante la planificación y el diseño (Meses 1 y 2), la mayor concentración de esfuerzo y costo durante los tres incrementos de construcción (Meses 3, 4 y 5) y una estabilización en el cierre y verificación integral (Mes 6):
 
-| Periodo | Fase / Hito asociado | Horas planeadas | Costo planeado del periodo (COP) | Costo planeado acumulado (COP) | Porcentaje acumulado |
-|---|---|---|---|---|---|
-| **Mes 1** (Dic 2026) | Planificación y Línea Base (`H1`) | 57,66 h | $1.585.760 | $1.585.760 | 10,0% |
-| **Mes 2** (Ene 2027) | Arquitectura y Diseño (`H2`) | 86,50 h | $2.378.640 | $3.964.400 | 25,0% |
-| **Mes 3** (Feb 2027) | Incremento 1: Usuarios y Carga (`H3`) | 115,33 h | $3.171.520 | $7.135.920 | 45,0% |
-| **Mes 4** (Mar 2027) | Incremento 2: OCR, Metadatos y Búsqueda (`H4`) | 126,86 h | $3.488.672 | $10.624.592 | 67,0% |
-| **Mes 5** (Abr 2027) | Incremento 3: Auditoría y Backups (`H5`) | 115,33 h | $3.171.520 | $13.796.112 | 87,0% |
-| **Mes 6** (May–Jun 2027) | Verificación Integral y Entrega (`H6`) | 74,96 h | $2.061.488 | $15.857.600 | 100,0% |
-| **Total (BAC)** | **Proyecto Paperless completo** | **576,64 h** | **$15.857.600** | **$15.857.600** | **100,0%** |
+| Mes / Hito | Fase Principal | Esfuerzo Mensual (Horas) | % Mensual | Costo Mensual (COP) | Costo Acumulado (COP) | % Acumulado |
+|---|---|---:|---:|---:|---:|---:|
+| **Mes 1 (`H1`)** | Planificación y Requisitos | 28,83 h | 5% | $792.880 | $792.880 | 5% |
+| **Mes 2 (`H2`)** | Arquitectura y Diseño | 57,66 h | 10% | $1.585.760 | $2.378.640 | 15% |
+| **Mes 3 (`H3`)** | Desarrollo Incremento 1 | 144,16 h | 25% | $3.964.400 | $6.343.040 | 40% |
+| **Mes 4 (`H4`)** | Desarrollo Incremento 2 | 172,99 h | 30% | $4.757.280 | $11.100.320 | 70% |
+| **Mes 5 (`H5`)** | Desarrollo Incremento 3 | 126,86 h | 22% | $3.488.672 | $14.588.992 | 92% |
+| **Mes 6 (`H6`)** | Testing Integral y Cierre | 46,14 h | 8% | $1.268.608 | $15.857.600 | 100% |
+| **Total BAC** | **Proyecto Completo** | **576,64 h** | **100%** | **$15.857.600** | **$15.857.600** | **100%** |
 
 ## Resumen y conclusión del trabajo práctico en GitHub Projects
 
