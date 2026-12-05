@@ -49,12 +49,12 @@ El plazo total de ejecución del contrato será de **seis (6) meses calendario (
    * Reserva de contingencia (10%): **$1.441.600 COP** (conformando un Presupuesto Base BAC de **$15.857.600 COP**).
    * Reserva de gestión para cambios mayores aprobados (5%): **$792.880 COP** (ejecutable únicamente previa orden de cambio escrita y aprobada por **EL CLIENTE**).
 2. **Forma de pago condicionada a hitos:** El pago del Presupuesto Base (**$15.857.600 COP**) se efectuará contra la aprobación formal de cada hito en GitHub Projects, siguiendo la distribución de la Curva S:
-   * **Primer desembolso (10% — $1.585.760 COP):** A la firma del contrato y aprobación del Hito `H1`.
-   * **Segundo desembolso (15% — $2.378.640 COP):** A la aprobación del diseño arquitectónico en el Hito `H2`.
-   * **Tercer desembolso (20% — $3.171.520 COP):** A la entrega y aceptación del Incremento 1 (`H3`).
-   * **Cuarto desembolso (22% — $3.488.672 COP):** A la entrega y aceptación del Incremento 2 (`H4`).
-   * **Quinto desembolso (20% — $3.171.520 COP):** A la entrega y aceptación del Incremento 3 (`H5`).
-   * **Sexto desembolso (13% — $2.061.488 COP):** A la firma del Acta de Entrega Final y verificación no funcional (`H6`).
+* **Primer desembolso (5% — $792.880 COP):** A la firma del contrato y aprobación del Hito `H1`.
+* **Segundo desembolso (10% — $1.585.760 COP):** A la aprobación del diseño arquitectónico en el Hito `H2`.
+* **Tercer desembolso (25% — $3.964.400 COP):** A la entrega y aceptación del Incremento 1 (`H3`).
+* **Cuarto desembolso (30% — $4.757.280 COP):** A la entrega y aceptación del Incremento 2 (`H4`).
+* **Quinto desembolso (22% — $3.488.672 COP):** A la entrega y aceptación del Incremento 3 (`H5`).
+* **Sexto desembolso (8% — $1.268.608 COP):** A la firma del Acta de Entrega Final y verificación no funcional (`H6`).
 
 ---
 
