@@ -1,74 +1,55 @@
-# Repositorio plantilla — Entrega 1 (PMP + Contrato)
+# Paperless — Plataforma de Archivo Digital (Grupo 29)
 
-Repositorio base para desarrollar la Entrega 1 de la materia usando GitHub
-como herramienta de gestión de proyecto. La guía técnica de qué va dónde está
-en la sección **1.6** de la rúbrica.
+Repositorio de las **Entregas 1 y 2** de Calidad de Software (Universidad Nacional de Colombia, sede Medellín), que se califican juntas. Contiene la planificación (PMP y contrato) y el plan de calidad de **Paperless**, una plataforma web para digitalizar, clasificar, buscar y custodiar los documentos de una organización que hoy los guarda en papel.
 
-## Dónde va cada cosa
+> El contrato y los datos de la organización cliente son ficticios; se usan solo para este ejercicio.
 
-- **Wiki** (pestaña Wiki): documentación narrativa de los Pasos 1 a 8. El menú
-  lateral enlaza todas las páginas; cada página trae su propia estructura.
-- **Issues** (pestaña Issues): los módulos, requisitos funcionales y no
-  funcionales (Paso 2), los riesgos (Paso 5) y las actividades del cronograma
-  (Paso 6). Cada tipo se crea con su formulario.
-- **GitHub Project** (pestaña Projects): tres vistas sobre los issues:
-  *Registro de Requisitos*, *Registro de Riesgos* y *Roadmap*.
-- **GitHub Actions** (pestaña Actions): genera `docs/mapa-procesos.md`
-  (Paso 3).
+## Dónde está cada cosa
 
 | Contenido | Dónde |
 |---|---|
-| Extensión del modelo verbal (Paso 1) | Wiki |
-| Actores, necesidades, requisitos de interfaz (Paso 2) | Wiki |
-| Módulos y requisitos funcionales/no funcionales (Paso 2) | Issues (módulo = issue padre, requisito = sub-issue) + vista "Registro de Requisitos" |
-| Mapa de procesos (Paso 3) | Wiki (caracterización y diagrama) + Actions → `docs/mapa-procesos.md` |
-| Alcance, EDT y entregables; ciclo de vida (Paso 4) | Wiki (el EDT, como imagen incrustada) |
-| Introducción/tailoring y registro de riesgos (Paso 5) | Wiki + Issues + vista "Registro de Riesgos" |
-| Estimación, cronograma y presupuesto (Paso 6) | Wiki (tailoring, FPA/Planning Poker, presupuesto, curva S) + Milestones, Issues y vista "Roadmap" |
-| Aplicación normativa (Paso 7) | Wiki |
-| PMP y contrato (Paso 8) | Wiki |
+| Documentación narrativa (Pasos 1 a 8 y plan de calidad de la Entrega 2) | **Wiki** del repositorio. Empieza en la página `Home` |
+| Módulos, requisitos funcionales y no funcionales, riesgos, actividades del cronograma, características y medidas de calidad | **Issues** (con los formularios de `.github/ISSUE_TEMPLATE`) |
+| Vistas de seguimiento: *Registro de Requisitos*, *Registro de Riesgos*, *Roadmap* y *Plan de Medición* | **GitHub Project** del equipo |
+| Hitos del cronograma (H1 a H6) | **Milestones** |
+| Mapa de procesos generado | `docs/mapa-procesos.md` (lo produce el workflow `mapa-procesos-flujo-unico.yml`) |
+| Contratos de interfaz entre módulos | `docs/contracts/` (ver su README) |
 
-## Formularios de issues
+## Convención de issues
 
-| Formulario | Prefijo del título | Label |
+| Prefijo | Tipo | Label |
 |---|---|---|
-| Módulo del sistema | `[MOD-XX]` | `tipo:modulo` |
-| Requisito funcional | `[RF-XX]` | `tipo:funcional` |
-| Requisito no funcional | `[RNF-XX]` | `tipo:no-funcional` |
-| Riesgo | `[RSG-XX]` | `riesgo` |
-| Actividad de cronograma | `[ACT-XX]` | `actividad` (+ `ruta-critica` si aplica) |
+| `[MOD-XX]` | Módulo del sistema | `tipo:modulo` |
+| `[RF-XX]` | Requisito funcional | `tipo:funcional` |
+| `[RNF-XX]` | Requisito no funcional | `tipo:no-funcional` |
+| `[RSG-XX]` | Riesgo | `riesgo` |
+| `[ACT-XX]` | Actividad de cronograma | `actividad` (y `ruta-critica` si la holgura es 0) |
+| `[CAR-XX]` | Característica de calidad de producto | `tipo:caracteristica-calidad` |
+| `[MED-XX]` | Medida de calidad de producto | `tipo:medida-producto` y `origen:rnf` u `origen:implicita` |
 
-Los requisitos se asocian a su módulo como **sub-issues** (en el issue del
-módulo: *Sub-issues → Add existing issue*). Un issue tiene un solo padre. Los
-requisitos que afectan a todo el sistema van bajo `[MOD-00] Transversal`.
+Los requisitos se asocian a su módulo, y las medidas a su característica, como sub-issues.
 
-## Qué workflow de Actions usar (Paso 3)
+## Módulos y cronograma
 
-Usa **solo uno** de los dos, según el modelo de ciclo de vida que tu equipo
-defina:
+Seis módulos: gestión de usuarios y permisos, digitalización y carga, clasificación y organización, búsqueda y consulta, auditoría y reportes, y copias de seguridad y recuperación. El proyecto dura 24 semanas (120 días hábiles) con un ciclo de vida iterativo e incremental: planificación y requisitos (`H1`), arquitectura y diseño (`H2`), tres incrementos (`H3`, `H4`, `H5`) y verificación integral con entrega (`H6`).
 
-- **`mapa-procesos-flujo-unico.yml`**: modelos sin procesos simultáneos
-  (secuencial, iterativo, incremental, cascada simple, etc.).
-- **`mapa-procesos-paralelo.yml`**: modelos con dos o más ramas de procesos que
-  ocurren al mismo tiempo y luego se unen.
+## Flujo de trabajo
 
-Ambos se ejecutan manualmente desde la pestaña **Actions** (botón *Run
-workflow*): no se disparan solos con cada `push`. El resultado queda en
-`docs/mapa-procesos.md`. La carpeta `docs/ejemplo-iot/` es solo una salida de
-ejemplo.
+- Los cambios a la documentación se hacen en la wiki y los cambios al repositorio en commits con mensajes que digan qué cambió y por qué.
+- Cualquier modificación a las líneas base de requisitos, alcance o cronograma se evalúa y se registra antes de aplicarse (ver el PMP en la wiki).
+- Cuando exista código, todo Pull Request usa la plantilla de `.github/PULL_REQUEST_TEMPLATE.md`.
 
-## Estructura del repositorio
+## Estructura
 
 ```
 .github/
-  workflows/                 # Paso 3: mapa de procesos (flujo único / paralelo)
-  ISSUE_TEMPLATE/            # Formularios: módulo, requisitos, riesgo, actividad
+  workflows/        # mapa de procesos (flujo único) y plantilla de ejemplo paralelo
+  ISSUE_TEMPLATE/   # formularios de issues
+  PULL_REQUEST_TEMPLATE.md
 docs/
-  mapa-procesos.md           # Lo genera el workflow del Paso 3
-  ejemplo-iot/               # Salida de ejemplo (referencia)
-wiki-plantillas/             # Contenido fuente de la wiki (lo copia el monitor)
-scripts/                     # Solo para el monitor (aprovisionamiento)
+  mapa-procesos.md  # generado por el workflow
+  contracts/        # contratos de interfaz versionados
+  ejemplo-iot/      # salida de ejemplo del equipo docente (referencia)
+wiki-plantillas/    # material del equipo docente
+scripts/            # material del equipo docente
 ```
-
-> **Estudiantes:** no necesitan ejecutar nada de `scripts/` ni de
-> `wiki-plantillas/`. Esa preparación ya la hizo el monitor.
